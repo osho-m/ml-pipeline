@@ -1,10 +1,10 @@
 # ML Pipeline using Scikit-Learn
 
-An end-to-end **Machine Learning pipeline** built with Scikit-Learn to predict item outlet sales using the BigMart Sales dataset. The project covers the complete ML workflow — from data preprocessing to model evaluation — comparing Linear Regression and Random Forest Regressor.
+Start with `ML Pipeline using Scikit Learn.ipynb` to compare linear regression and random forests on BigMart outlet sales. For a classification example, open `ml_pipeline.ipynb`, which uses Titanic passenger data and the local `transformers.py` and `functions.py` modules.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project demonstrates how to build a structured ML pipeline including:
 - Handling missing values
@@ -17,7 +17,7 @@ This project demonstrates how to build a structured ML pipeline including:
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 **BigMart Sales Dataset** (`train_v9rqX0R.csv`)
 
@@ -42,7 +42,7 @@ This project demonstrates how to build a structured ML pipeline including:
 
 ---
 
-## 🔧 Pipeline Steps
+## Pipeline Steps
 
 ### 1. Data Loading & Exploration
 ```python
@@ -69,7 +69,7 @@ Applied to: `Item_MRP`
 
 ---
 
-## 🤖 Models & Results
+## Models & Results
 
 | Model | RMSE (Train) | RMSE (Test) |
 |---|---|---|
@@ -80,7 +80,7 @@ The **Random Forest Regressor** outperforms Linear Regression on both train and 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python 3.x
 - Pandas
@@ -91,7 +91,7 @@ The **Random Forest Regressor** outperforms Linear Regression on both train and 
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ml-pipeline/
@@ -101,7 +101,7 @@ ml-pipeline/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -119,7 +119,7 @@ jupyter notebook "ML Pipeline using Scikit Learn.ipynb"
 
 ---
 
-## 🔍 Key Concepts Demonstrated
+## Key Concepts Demonstrated
 
 - **Missing Value Imputation** — Mean for numerical, mode for categorical
 - **One-Hot Encoding** — Using `category_encoders` library
@@ -129,7 +129,7 @@ jupyter notebook "ML Pipeline using Scikit Learn.ipynb"
 
 ---
 
-## 👤 Author
+## Author
 
 **Osho Muralidaran**  
 [LinkedIn](https://www.linkedin.com/in/osho-m) · [GitHub](https://github.com/osho-m)
