@@ -76,7 +76,7 @@ Applied to: `Item_MRP`
 | Linear Regression | 1120.42 | 1148.71 |
 | Random Forest Regressor (max_depth=10) | **895.90** | **1119.78** |
 
-The **Random Forest Regressor** outperforms Linear Regression on both train and test sets, indicating better capture of non-linear relationships in the data.
+The random forest has the lower RMSE on this split. The first comparison fits preprocessing on the full dataset before splitting it. See [how to repeat the comparison with a separate holdout](docs/bigmart.md).
 
 ---
 
@@ -93,11 +93,8 @@ The **Random Forest Regressor** outperforms Linear Regression on both train and 
 
 ## Project Structure
 
-```
-ml-pipeline/
-│
-└── ML Pipeline using Scikit Learn.ipynb   # Full pipeline notebook
-```
+- [BigMart sales](ML%20Pipeline%20using%20Scikit%20Learn.ipynb) compares regressors and builds a pipeline for a second CSV.
+- [Titanic survival](ml_pipeline.ipynb) imports [custom transformers](transformers.py) and [a scoring function](functions.py). See [how to check the pipeline's inputs and output](docs/titanic.md).
 
 ---
 
@@ -106,7 +103,7 @@ ml-pipeline/
 ### Prerequisites
 
 ```bash
-pip install pandas numpy matplotlib scikit-learn category_encoders
+python -m pip install notebook pandas numpy matplotlib seaborn scikit-learn category_encoders
 ```
 
 ### Run the Notebook
@@ -115,7 +112,7 @@ pip install pandas numpy matplotlib scikit-learn category_encoders
 jupyter notebook "ML Pipeline using Scikit Learn.ipynb"
 ```
 
-> **Note:** Place `train_v9rqX0R.csv` in the same directory as the notebook before running.
+Put `train_v9rqX0R.csv` beside the BigMart notebook. The final prediction cells also read `test_AbJTz2l.csv`. Neither file ships with the repository. The Titanic notebook fetches its dataset through Seaborn.
 
 ---
 
@@ -125,7 +122,7 @@ jupyter notebook "ML Pipeline using Scikit Learn.ipynb"
 - **One-Hot Encoding** — Using `category_encoders` library
 - **Feature Scaling** — StandardScaler on continuous features
 - **Model Comparison** — Linear Regression vs Random Forest using RMSE
-- **Train-Test Split** — Proper holdout evaluation
+- **Train-Test Split** — Comparing training and holdout errors
 
 ---
 
